@@ -1,0 +1,131 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: linear-gradient(
+    90deg,
+    #151416,
+    #3e0f44,
+    #00c6ff,
+    #a18cd1,
+    #70275b
+  );
+  background-size: 400% 400%;
+  animation: changeBg 12s ease infinite;
+}
+
+.bg-animation {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  z-index: -1;
+  color: #ffffff;
+}
+
+.bg-animation span {
+  position: absolute;
+  top: -10%;
+  font-size: 4rem;
+  opacity: 0.6;
+  animation: fall linear infinite;
+}
+
+.bg-animation span:nth-child(1) {
+  left: 10%;
+  animation-duration: 12s;
+}
+
+.bg-animation span:nth-child(2) {
+  left: 30%;
+  animation-duration: 15s;
+}
+
+.bg-animation span:nth-child(3) {
+  left: 50%;
+  animation-duration: 10s;
+}
+
+.bg-animation span:nth-child(4) {
+  left: 70%;
+  animation-duration: 18s;
+}
+
+.bg-animation span:nth-child(5) {
+  left: 90%;
+  animation-duration: 14s;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(120vh);
+  }
+}
+
+@keyframes changeBg {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.form-container {
+  background: rgba(36, 2, 2, 0.1);
+  padding: 4rem;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(8px);
+}
+
+.form-container h2{
+    color: #ffffff;
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2em;
+}
+
+.form-contents{
+    display: flex;
+    flex-direction: column;
+    padding: 8px;
+}
+
+label{
+    color: #eee6e6;
+    font-size: 1.5em;
+    font-weight: 600;
+}
+
+input{
+    padding: 14px 20px;
+    outline: none;
+    border: 1px solid #141414;
+    border-radius: 6px;
+    width: 440px;
+}
+
+button{
+    text-align: center;
+    padding: 14px 20px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 6px;
+    background-color: #141614;
+    color: white;
+    font-size: 1.2em;
+    cursor: pointer;
+}
+
